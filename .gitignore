@@ -1,0 +1,15 @@
+# Original raw source files (kept locally for reference — not needed by the published site,
+# since usable copies already live under assets/)
+/my pictures/
+/certificate pictures/
+/newsletters/
+/reels/
+/social media management-graphic design/
+/Copy of HazelF - VA Resume.pdf
+/email management.png
+/links of certificate.docx
+
+# Editor / OS / tooling
+/.claude/
+.DS_Store
+Thumbs.db
